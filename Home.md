@@ -33,3 +33,6 @@ http://www.jmarshall.com/easy/http/
 Using Internet Sockets
 http://beej.us/guide/bgnet/output/html/multipage/index.html
 
+**FCGI + Application**
+http://althenia.net/fcgicc
+
