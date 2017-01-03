@@ -36,3 +36,14 @@ http://beej.us/guide/bgnet/output/html/multipage/index.html
 **FCGI + Application**
 http://althenia.net/fcgicc
 
+**Dobre pytanie na stacku**
+What is Common Gateway Interface (CGI)?
+http://stackoverflow.com/questions/2089271/what-is-common-gateway-interface-cgi?rq=1
+
+**Dobrze wytłumaczone o co chodzi z samym CGI**
+http://www.whizkidtech.redprince.net/cgi-bin/tutorial
+
+**stack, zagubieni ludzie nie umiejący odpalić cgi(my)**
+http://stackoverflow.com/questions/28921089/i-have-written-my-own-http-server-and-i-want-to-execute-a-cgi-script-through-thi?rq=1
+
+http://stackoverflow.com/questions/13774727/http-server-call-cgi-progrm?rq=1
