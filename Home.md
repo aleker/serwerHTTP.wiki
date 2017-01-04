@@ -47,3 +47,6 @@ http://www.whizkidtech.redprince.net/cgi-bin/tutorial
 http://stackoverflow.com/questions/28921089/i-have-written-my-own-http-server-and-i-want-to-execute-a-cgi-script-through-thi?rq=1
 
 http://stackoverflow.com/questions/13774727/http-server-call-cgi-progrm?rq=1
+
+**Inna wersja fcgi w C, robi OpenSocket**
+https://gist.github.com/batuhangoksu/c583ed272d465ad19a63
