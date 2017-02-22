@@ -50,3 +50,6 @@ http://stackoverflow.com/questions/13774727/http-server-call-cgi-progrm?rq=1
 
 **Inna wersja fcgi w C, robi OpenSocket**
 https://gist.github.com/batuhangoksu/c583ed272d465ad19a63
+
+**SO_REUSEADDR
+http://stackoverflow.com/questions/14388706/socket-options-so-reuseaddr-and-so-reuseport-how-do-they-differ-do-they-mean-t
